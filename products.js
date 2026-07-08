@@ -1,0 +1,1 @@
+const products=[{id:1,name:'Running Shoes',price:2499,image:'https://via.placeholder.com/200?text=Shoes'},{id:2,name:'Headphones',price:1799,image:'https://via.placeholder.com/200?text=Headphones'},{id:3,name:'Smart+Watch',price:4999,image:'https://via.placeholder.com/200?text=Watch'}];
